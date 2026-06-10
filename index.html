@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word Crawler Machine</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <span class="nav-logo">◈ Crawler</span>
+      <ul class="nav-links">
+        <li><a href="#">홈</a></li>
+        <li><a href="#">기능</a></li>
+        <li><a href="#">사용법</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <p class="hero-eyebrow">Web Crawler Machine</p>
+    <h1 class="hero-title">웹 크롤러 머신</h1>
+    <p class="hero-sub">원하는 플랫폼을 선택하고 크롤링을 시작하세요.</p>
+    <div class="search-bar">
+      <input type="text" id="urlInput" placeholder="예: samsung galaxy S25" autocomplete="off" />
+      <button id="crawlBtn">크롤링 시작</button>
+    </div>
+  </section>
+
+  <section class="options">
+    <div class="options-inner">
+      <button class="option-btn active" data-type="playstore">
+        <img class="option-icon" src="assets/icons/playstore.svg" alt="Google Play" />
+        <span>구글 플레이 스토어</span>
+      </button>
+      <button class="option-btn" data-type="appstore">
+        <img class="option-icon" src="assets/icons/appstore.svg" alt="App Store" />
+        <span>애플 앱스토어</span>
+      </button>
+      <button class="option-btn" data-type="youtube">
+        <img class="option-icon" src="assets/icons/youtube.svg" alt="YouTube" />
+        <span>유튜브</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="stats" id="stats" hidden>
+    <div class="stats-inner">
+      <div class="stat-item">
+        <span class="stat-num" id="statWords">0</span>
+        <span class="stat-label">총 단어수</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" id="statLinks">0</span>
+        <span class="stat-label">링크수</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" id="statImages">0</span>
+        <span class="stat-label">이미지수</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" id="statTime">—</span>
+        <span class="stat-label">소요 시간</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="results">
+    <div class="results-inner" id="resultsContent">
+      <div class="empty-state">
+        <div class="empty-icon">🕷</div>
+        <p>크롤링 하고자 하는 단어를 입력하고 크롤링을 시작하세요.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="loading-overlay" id="loadingOverlay" hidden>
+    <div class="loading-spinner"></div>
+    <p>크롤링 중...</p>
+  </div>
+
+  <script src="js/crawler.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

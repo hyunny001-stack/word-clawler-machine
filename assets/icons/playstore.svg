@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50">
+  <!-- 4-color Google Play arrow -->
+  <path d="M2,2 L15,25 L2,25 Z"  fill="#00BCD4"/>
+  <path d="M2,25 L15,25 L2,48 Z" fill="#4CAF50"/>
+  <path d="M2,2  L15,25 L48,25 Z" fill="#FFCA28"/>
+  <path d="M2,48 L15,25 L48,25 Z" fill="#F44336"/>
+</svg>
